@@ -20,7 +20,28 @@
             }
             @if (revealed)
             {
-                <blockquote class="ref-text">@Current.Back</blockquote>
+                <blockquote class="ref-text">
+                    @if (Current.Highlight is null)
+                    {
+                        @Current.Back
+                    }
+                    else
+                    {
+                        var target = QuoteChecker.Normalize(Current.Highlight);
+                        @foreach (var token in Current.Back.Split(' ', StringSplitOptions.RemoveEmptyEntries))
+                        {
+                            if (QuoteChecker.Normalize(token) == target)
+                            {
+                                <mark class="ref-highlight">@token</mark>
+                            }
+                            else
+                            {
+                                <span>@token</span>
+                            }
+                            @(" ")
+                        }
+                    }
+                </blockquote>
                 @if (Current.Answers is { Count: > 0 })
                 {
                     <dl class="ref-answers">

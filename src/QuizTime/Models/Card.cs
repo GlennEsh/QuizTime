@@ -6,12 +6,14 @@ namespace QuizTime.Models;
 /// <param name="Label">Short name for the card, used in the summary (e.g. the verse reference).</param>
 /// <param name="Asks">Optional list of questions shown with the front (e.g. "Who said it?").</param>
 /// <param name="Answers">Optional question/answer pairs revealed with the back.</param>
+/// <param name="Highlight">Optional word to highlight in the back text (e.g. the clue word).</param>
 public record Card(
     string Front,
     string Back,
     string Label,
     IReadOnlyList<string>? Asks = null,
-    IReadOnlyList<(string Question, string Answer)>? Answers = null);
+    IReadOnlyList<(string Question, string Answer)>? Answers = null,
+    string? Highlight = null);
 
 /// <summary>One entry in FTV.json: a verse start that uniquely identifies its verse.</summary>
 public class FinishVerseEntry

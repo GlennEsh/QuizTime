@@ -46,7 +46,7 @@ public class PassageService(HttpClient http)
             .Select(e =>
             {
                 var verse = verses[(e.Book, e.Chapter, e.Verse)];
-                return new Card(e.Word, verse.Text, verse.Reference);
+                return new Card(e.Word, verse.Text, verse.Reference, Highlight: e.Word);
             })
             .ToList();
     }

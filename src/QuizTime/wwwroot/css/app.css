@@ -131,3 +131,5 @@ code {
 @media (hover: none) and (pointer: coarse) {
     .kbd-hint { display: none; }
 }
+
+.ref-highlight { background: #ffe066; color: inherit; padding: 0 .2rem; border-radius: .2rem; font-weight: 600; }
