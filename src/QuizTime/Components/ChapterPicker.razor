@@ -1,0 +1,75 @@
+@inject PassageService Passages
+@inject LocalSettings Settings
+
+@if (books is null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <p>Choose the chapters to practice.</p>
+
+    @foreach (var b in books)
+    {
+        var book = b;
+        var allSelected = book.Chapters.All(c => selected.Contains(new ChapterKey(book.Name, c.Number)));
+        <fieldset class="mb-3">
+            <legend class="fs-5">
+                @book.Name
+                <button type="button" class="btn btn-link btn-sm" @onclick="() => ToggleBook(book, !allSelected)">
+                    @(allSelected ? "Clear all" : "Select all")
+                </button>
+            </legend>
+            @foreach (var c in book.Chapters)
+            {
+                var key = new ChapterKey(book.Name, c.Number);
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="ch-@book.Name-@c.Number"
+                           checked="@selected.Contains(key)"
+                           @onchange="e => ToggleChapter(key, (bool)e.Value!)" />
+                    <label class="form-check-label" for="ch-@book.Name-@c.Number">@c.Number</label>
+                </div>
+            }
+        </fieldset>
+    }
+
+    <button class="btn btn-primary" disabled="@(selected.Count == 0)" @onclick="() => OnStart.InvokeAsync(selected)">Start</button>
+}
+
+@code {
+    /// <summary>Local-storage key under which this exercise remembers its chapter selection.</summary>
+    [Parameter, EditorRequired] public string SettingsKey { get; set; } = "";
+
+    [Parameter] public EventCallback<ISet<ChapterKey>> OnStart { get; set; }
+
+    private IReadOnlyList<Book>? books;
+    private HashSet<ChapterKey> selected = [];
+
+    protected override async Task OnInitializedAsync()
+    {
+        books = await Passages.GetBooksAsync();
+
+        // Restore the remembered selection, dropping anything no longer in the data.
+        var saved = await Settings.GetAsync<List<ChapterKey>>(SettingsKey) ?? [];
+        var valid = books.SelectMany(b => b.Chapters.Select(c => new ChapterKey(b.Name, c.Number))).ToHashSet();
+        selected = saved.Where(valid.Contains).ToHashSet();
+    }
+
+    private async Task ToggleChapter(ChapterKey key, bool isChecked)
+    {
+        if (isChecked) selected.Add(key); else selected.Remove(key);
+        await SaveAsync();
+    }
+
+    private async Task ToggleBook(Book book, bool select)
+    {
+        foreach (var c in book.Chapters)
+        {
+            var key = new ChapterKey(book.Name, c.Number);
+            if (select) selected.Add(key); else selected.Remove(key);
+        }
+        await SaveAsync();
+    }
+
+    private Task SaveAsync() => Settings.SetAsync(SettingsKey, selected.ToList());
+}

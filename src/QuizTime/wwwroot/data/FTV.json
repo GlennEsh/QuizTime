@@ -1,0 +1,920 @@
+[
+    {
+        "phrase":  "Paul,",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  1
+    },
+    {
+        "phrase":  "Grace",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  2
+    },
+    {
+        "phrase":  "Blessed",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  3
+    },
+    {
+        "phrase":  "According",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  4
+    },
+    {
+        "phrase":  "Having predestinated",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  5
+    },
+    {
+        "phrase":  "In whom we have redemption",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  7
+    },
+    {
+        "phrase":  "Having made",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  9
+    },
+    {
+        "phrase":  "In whom also",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  11
+    },
+    {
+        "phrase":  "In whom ye",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  13
+    },
+    {
+        "phrase":  "Which is",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  14
+    },
+    {
+        "phrase":  "That the God",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  17
+    },
+    {
+        "phrase":  "The eyes",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  18
+    },
+    {
+        "phrase":  "And hath put",
+        "book":  "Ephesians",
+        "chapter":  1,
+        "verse":  22
+    },
+    {
+        "phrase":  "And you",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  1
+    },
+    {
+        "phrase":  "Wherein",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  2
+    },
+    {
+        "phrase":  "Among",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  3
+    },
+    {
+        "phrase":  "And hath raised",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  6
+    },
+    {
+        "phrase":  "That in",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  7
+    },
+    {
+        "phrase":  "For by",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  8
+    },
+    {
+        "phrase":  "Not of",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  9
+    },
+    {
+        "phrase":  "For we are",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  10
+    },
+    {
+        "phrase":  "But now",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  13
+    },
+    {
+        "phrase":  "For he",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  14
+    },
+    {
+        "phrase":  "Having abolished",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  15
+    },
+    {
+        "phrase":  "For through",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  18
+    },
+    {
+        "phrase":  "Now therefore",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  19
+    },
+    {
+        "phrase":  "And are",
+        "book":  "Ephesians",
+        "chapter":  2,
+        "verse":  20
+    },
+    {
+        "phrase":  "Which in",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  5
+    },
+    {
+        "phrase":  "That the Gentiles",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  6
+    },
+    {
+        "phrase":  "Unto me,",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  8
+    },
+    {
+        "phrase":  "And to make",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  9
+    },
+    {
+        "phrase":  "To",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  10
+    },
+    {
+        "phrase":  "In whom we have boldness",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  12
+    },
+    {
+        "phrase":  "That he",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  16
+    },
+    {
+        "phrase":  "That Christ",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  17
+    },
+    {
+        "phrase":  "May",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  18
+    },
+    {
+        "phrase":  "And to know",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  19
+    },
+    {
+        "phrase":  "Now unto",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  20
+    },
+    {
+        "phrase":  "Unto him",
+        "book":  "Ephesians",
+        "chapter":  3,
+        "verse":  21
+    },
+    {
+        "phrase":  "I therefore,",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  1
+    },
+    {
+        "phrase":  "With",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  2
+    },
+    {
+        "phrase":  "Endeavouring",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  3
+    },
+    {
+        "phrase":  "There",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  4
+    },
+    {
+        "phrase":  "One Lord,",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  5
+    },
+    {
+        "phrase":  "One God",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  6
+    },
+    {
+        "phrase":  "But unto",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  7
+    },
+    {
+        "phrase":  "And he gave",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  11
+    },
+    {
+        "phrase":  "For the perfecting",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  12
+    },
+    {
+        "phrase":  "Till",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  13
+    },
+    {
+        "phrase":  "This",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  17
+    },
+    {
+        "phrase":  "That ye",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  22
+    },
+    {
+        "phrase":  "And be renewed",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  23
+    },
+    {
+        "phrase":  "And that",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  24
+    },
+    {
+        "phrase":  "Wherefore putting",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  25
+    },
+    {
+        "phrase":  "Be ye angry",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  26
+    },
+    {
+        "phrase":  "Neither",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  27
+    },
+    {
+        "phrase":  "Let him",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  28
+    },
+    {
+        "phrase":  "Let no corrupt",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  29
+    },
+    {
+        "phrase":  "And grieve",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  30
+    },
+    {
+        "phrase":  "Let all",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  31
+    },
+    {
+        "phrase":  "And be ye",
+        "book":  "Ephesians",
+        "chapter":  4,
+        "verse":  32
+    },
+    {
+        "phrase":  "Be ye therefore",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  1
+    },
+    {
+        "phrase":  "And walk",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  2
+    },
+    {
+        "phrase":  "But fornication,",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  3
+    },
+    {
+        "phrase":  "For this ye",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  5
+    },
+    {
+        "phrase":  "Let no man",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  6
+    },
+    {
+        "phrase":  "For ye",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  8
+    },
+    {
+        "phrase":  "For the fruit",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  9
+    },
+    {
+        "phrase":  "And have",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  11
+    },
+    {
+        "phrase":  "For it",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  12
+    },
+    {
+        "phrase":  "But all",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  13
+    },
+    {
+        "phrase":  "Wherefore he",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  14
+    },
+    {
+        "phrase":  "See",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  15
+    },
+    {
+        "phrase":  "Redeeming",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  16
+    },
+    {
+        "phrase":  "Wherefore be",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  17
+    },
+    {
+        "phrase":  "Speaking",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  19
+    },
+    {
+        "phrase":  "Giving",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  20
+    },
+    {
+        "phrase":  "Submitting",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  21
+    },
+    {
+        "phrase":  "For this cause",
+        "book":  "Ephesians",
+        "chapter":  5,
+        "verse":  31
+    },
+    {
+        "phrase":  "Children,",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  1
+    },
+    {
+        "phrase":  "Honour",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  2
+    },
+    {
+        "phrase":  "And, ye",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  4
+    },
+    {
+        "phrase":  "Servants,",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  5
+    },
+    {
+        "phrase":  "Not with",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  6
+    },
+    {
+        "phrase":  "Knowing",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  8
+    },
+    {
+        "phrase":  "Finally,",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  10
+    },
+    {
+        "phrase":  "Put on",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  11
+    },
+    {
+        "phrase":  "For we wrestle",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  12
+    },
+    {
+        "phrase":  "Wherefore take",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  13
+    },
+    {
+        "phrase":  "Stand",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  14
+    },
+    {
+        "phrase":  "And your",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  15
+    },
+    {
+        "phrase":  "Above",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  16
+    },
+    {
+        "phrase":  "And take",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  17
+    },
+    {
+        "phrase":  "Praying",
+        "book":  "Ephesians",
+        "chapter":  6,
+        "verse":  18
+    },
+    {
+        "phrase":  "Hear, ye",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  1
+    },
+    {
+        "phrase":  "For I",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  2
+    },
+    {
+        "phrase":  "Get",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  5
+    },
+    {
+        "phrase":  "Wisdom",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  7
+    },
+    {
+        "phrase":  "Hear, O",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  10
+    },
+    {
+        "phrase":  "I have",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  11
+    },
+    {
+        "phrase":  "When",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  12
+    },
+    {
+        "phrase":  "Take",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  13
+    },
+    {
+        "phrase":  "Enter",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  14
+    },
+    {
+        "phrase":  "Avoid",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  15
+    },
+    {
+        "phrase":  "But the",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  18
+    },
+    {
+        "phrase":  "The way",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  19
+    },
+    {
+        "phrase":  "My",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  20
+    },
+    {
+        "phrase":  "For they",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  22
+    },
+    {
+        "phrase":  "Keep",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  23
+    },
+    {
+        "phrase":  "Put away",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  24
+    },
+    {
+        "phrase":  "Let thine eyes look",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  25
+    },
+    {
+        "phrase":  "Ponder",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  26
+    },
+    {
+        "phrase":  "Turn",
+        "book":  "Proverbs",
+        "chapter":  4,
+        "verse":  27
+    },
+    {
+        "phrase":  "Now it",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  1
+    },
+    {
+        "phrase":  "And the name",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  2
+    },
+    {
+        "phrase":  "And they",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  4
+    },
+    {
+        "phrase":  "Then she",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  6
+    },
+    {
+        "phrase":  "And Ruth said,",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  16
+    },
+    {
+        "phrase":  "Where",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  17
+    },
+    {
+        "phrase":  "I went",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  21
+    },
+    {
+        "phrase":  "So Naomi",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  22
+    },
+    {
+        "phrase":  "And Naomi had",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  1
+    },
+    {
+        "phrase":  "And Ruth the",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  2
+    },
+    {
+        "phrase":  "And, behold,",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  4
+    },
+    {
+        "phrase":  "Let thine eyes be",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  9
+    },
+    {
+        "phrase":  "The LORD",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  12
+    },
+    {
+        "phrase":  "And when she was",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  15
+    },
+    {
+        "phrase":  "And let",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  16
+    },
+    {
+        "phrase":  "So she gleaned",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  17
+    },
+    {
+        "phrase":  "And she took",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  18
+    },
+    {
+        "phrase":  "And her",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  19
+    },
+    {
+        "phrase":  "And Naomi said unto her",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  20
+    },
+    {
+        "phrase":  "And Naomi said unto Ruth",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  22
+    },
+    {
+        "phrase":  "So she kept",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  23
+    },
+    {
+        "phrase":  "Then Naomi",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  1
+    },
+    {
+        "phrase":  "Wash",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  3
+    },
+    {
+        "phrase":  "And it",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  4
+    },
+    {
+        "phrase":  "And she said",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  5
+    },
+    {
+        "phrase":  "And now",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  12
+    },
+    {
+        "phrase":  "Also",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  15
+    },
+    {
+        "phrase":  "And when she came",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  16
+    },
+    {
+        "phrase":  "Then said she,",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  18
+    },
+    {
+        "phrase":  "Then went",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  1
+    },
+    {
+        "phrase":  "And he took",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  2
+    },
+    {
+        "phrase":  "And he said",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  3
+    },
+    {
+        "phrase":  "Then said Boaz,",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  5
+    },
+    {
+        "phrase":  "And the kinsman",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  6
+    },
+    {
+        "phrase":  "Now this",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  7
+    },
+    {
+        "phrase":  "Moreover",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  10
+    },
+    {
+        "phrase":  "And all",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  11
+    },
+    {
+        "phrase":  "So Boaz",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  13
+    },
+    {
+        "phrase":  "And he shall",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  15
+    },
+    {
+        "phrase":  "And the women",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  17
+    }
+]

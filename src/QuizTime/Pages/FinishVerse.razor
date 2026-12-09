@@ -1,0 +1,28 @@
+@page "/finish-verse"
+@inject PassageService Passages
+
+<PageTitle>Finish this verse</PageTitle>
+
+<h1>Finish this verse</h1>
+
+@if (cards is null)
+{
+    <ChapterPicker SettingsKey="finish-verse.chapters" OnStart="StartAsync" />
+}
+else
+{
+    <FlashcardExercise Cards="cards" Passage="@passage"
+                       Instructions="Finish the verse out loud, then press"
+                       OnChangePassage="() => cards = null" />
+}
+
+@code {
+    private List<Card>? cards;
+    private string passage = "";
+
+    private async Task StartAsync(ISet<ChapterKey> chapters)
+    {
+        cards = await Passages.GetFinishVerseCardsAsync(chapters);
+        passage = Describe.Chapters(chapters);
+    }
+}

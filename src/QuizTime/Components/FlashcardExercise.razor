@@ -1,0 +1,166 @@
+@if (stage == Stage.Exercise)
+{
+    <div class="ref-exercise" tabindex="0" @ref="exerciseDiv" @onkeydown="OnKeyDown">
+        <p class="text-muted">
+            Right: <strong>@correct.Count</strong> &middot;
+            Wrong answers: <strong>@wrongCount</strong> &middot;
+            Remaining: <strong>@remaining.Count</strong>
+        </p>
+
+        <div class="ref-card">
+            <div class="ref-reference">@Current.Front</div>
+            @if (revealed)
+            {
+                <blockquote class="ref-text">@Current.Back</blockquote>
+                @if (Current.Label != Current.Front)
+                {
+                    <p class="text-muted">@Current.Label</p>
+                }
+                <p>Did you get it right?</p>
+                <button class="btn btn-success me-2" @onclick="() => Answer(true)">Yes (Y)</button>
+                <button class="btn btn-danger" @onclick="() => Answer(false)">No (N)</button>
+            }
+            else
+            {
+                <p class="text-muted">@Instructions <kbd>Space</kbd> to check.</p>
+                <button class="btn btn-primary" @onclick="Reveal">Show answer</button>
+            }
+        </div>
+
+        <button class="btn btn-outline-secondary mt-3" @onclick="Quit">Quit</button>
+    </div>
+}
+else
+{
+    <h2>@(remaining.Count == 0 ? "All done!" : "Stopped")</h2>
+    <p>@Passage</p>
+    <p>
+        Right: <strong>@correct.Count</strong> of @total<br />
+        Wrong answers given: <strong>@wrongCount</strong><br />
+        Not yet right: <strong>@remaining.Count</strong>
+    </p>
+
+    @if (missed.Count > 0)
+    {
+        <p>Missed at least once:</p>
+        <ul>
+            @foreach (var c in missed)
+            {
+                <li>@c.Label</li>
+            }
+        </ul>
+    }
+
+    <button class="btn btn-primary me-2" @onclick="Start">Try again</button>
+    <button class="btn btn-outline-secondary" @onclick="() => OnChangePassage.InvokeAsync()">Change passage</button>
+}
+
+@code {
+    private enum Stage { Exercise, Summary }
+
+    [Parameter, EditorRequired] public List<Card> Cards { get; set; } = [];
+
+    /// <summary>Describes the chosen passage on the summary screen.</summary>
+    [Parameter] public string Passage { get; set; } = "";
+
+    /// <summary>Prompt shown before the answer is revealed, e.g. "Recall the verse, then press".</summary>
+    [Parameter] public string Instructions { get; set; } = "Recall the answer, then press";
+
+    [Parameter] public EventCallback OnChangePassage { get; set; }
+
+    private readonly Random rng = new();
+    private Stage stage = Stage.Exercise;
+    private List<Card> remaining = [];
+    private readonly List<Card> correct = [];
+    private readonly List<Card> missed = [];
+    private Card Current = null!;
+    private int total;
+    private int wrongCount;
+    private bool revealed;
+
+    private ElementReference exerciseDiv;
+    private bool focusPending;
+
+    protected override void OnInitialized() => Start();
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (focusPending)
+        {
+            focusPending = false;
+            await exerciseDiv.FocusAsync();
+        }
+    }
+
+    private void Start()
+    {
+        remaining = [.. Cards];
+        correct.Clear();
+        missed.Clear();
+        wrongCount = 0;
+        total = remaining.Count;
+        if (total == 0)
+        {
+            stage = Stage.Summary;
+            return;
+        }
+        stage = Stage.Exercise;
+        PickNext(null);
+    }
+
+    private void PickNext(Card? previous)
+    {
+        do
+        {
+            Current = remaining[rng.Next(remaining.Count)];
+        }
+        // Avoid showing the same card twice in a row when others are available.
+        while (remaining.Count > 1 && Current == previous);
+
+        revealed = false;
+        focusPending = true;
+    }
+
+    private void Reveal()
+    {
+        revealed = true;
+        focusPending = true;
+    }
+
+    private void Answer(bool gotIt)
+    {
+        var previous = Current;
+        if (gotIt)
+        {
+            remaining.Remove(Current);
+            correct.Add(Current);
+        }
+        else
+        {
+            wrongCount++;
+            if (!missed.Contains(Current)) missed.Add(Current);
+        }
+
+        if (remaining.Count == 0)
+        {
+            stage = Stage.Summary;
+            return;
+        }
+
+        PickNext(previous);
+    }
+
+    private void Quit() => stage = Stage.Summary;
+
+    private void OnKeyDown(KeyboardEventArgs e)
+    {
+        if (stage != Stage.Exercise) return;
+        var key = e.Key.ToLowerInvariant();
+        if (!revealed)
+        {
+            if (key == " ") Reveal();
+        }
+        else if (key == "y") Answer(true);
+        else if (key == "n") Answer(false);
+    }
+}

@@ -1,0 +1,29 @@
+@page "/reference"
+@inject PassageService Passages
+
+<PageTitle>Reference</PageTitle>
+
+<h1>Reference</h1>
+
+@if (cards is null)
+{
+    <ChapterPicker SettingsKey="reference.chapters" OnStart="StartAsync" />
+}
+else
+{
+    <FlashcardExercise Cards="cards" Passage="@passage"
+                       Instructions="Recall the verse, then press"
+                       OnChangePassage="() => cards = null" />
+}
+
+@code {
+    private List<Card>? cards;
+    private string passage = "";
+
+    private async Task StartAsync(ISet<ChapterKey> chapters)
+    {
+        var verses = await Passages.GetVersesAsync(chapters);
+        passage = Describe.Chapters(chapters);
+        cards = verses.Select(v => new Card(v.Reference, v.Text, v.Reference)).ToList();
+    }
+}
