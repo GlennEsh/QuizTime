@@ -126,3 +126,8 @@ code {
 .ref-asks { color: #6c757d; margin: 0 0 .75rem; padding-left: 1.25rem; }
 .ref-answers dt { font-weight: 600; margin-top: .5rem; }
 .ref-answers dd { margin-left: 0; }
+
+/* Keyboard shortcut hints make no sense on phones and tablets (touch, no hover). */
+@media (hover: none) and (pointer: coarse) {
+    .kbd-hint { display: none; }
+}

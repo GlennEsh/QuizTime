@@ -36,8 +36,8 @@
                     <p class="text-muted">@Current.Label</p>
                 }
                 <p>Did you get it right?</p>
-                <button class="btn btn-success me-2" @onclick="() => Answer(true)">Yes (Y)</button>
-                <button class="btn btn-danger" @onclick="() => Answer(false)">No (N)</button>
+                <button class="btn btn-success me-2" @onclick="() => Answer(true)">Yes<span class="kbd-hint"> (Y)</span></button>
+                <button class="btn btn-danger" @onclick="() => Answer(false)">No<span class="kbd-hint"> (N)</span></button>
             }
             else
             {
