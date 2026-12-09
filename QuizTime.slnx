@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/QuizTime/QuizTime.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/QuizTime.Tests/QuizTime.Tests.csproj" />
+  </Folder>
 </Solution>

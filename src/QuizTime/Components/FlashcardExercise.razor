@@ -9,9 +9,28 @@
 
         <div class="ref-card">
             <div class="ref-reference">@Current.Front</div>
+            @if (Current.Asks is { Count: > 0 })
+            {
+                <ul class="ref-asks">
+                    @foreach (var q in Current.Asks)
+                    {
+                        <li>@q</li>
+                    }
+                </ul>
+            }
             @if (revealed)
             {
                 <blockquote class="ref-text">@Current.Back</blockquote>
+                @if (Current.Answers is { Count: > 0 })
+                {
+                    <dl class="ref-answers">
+                        @foreach (var (question, answer) in Current.Answers)
+                        {
+                            <dt>@question</dt>
+                            <dd>@answer</dd>
+                        }
+                    </dl>
+                }
                 @if (Current.Label != Current.Front)
                 {
                     <p class="text-muted">@Current.Label</p>

@@ -117,3 +117,12 @@ code {
 .ref-card { border: 1px solid #ccc; border-radius: .5rem; padding: 1.5rem; }
 .ref-reference { font-size: 2rem; font-weight: 600; margin-bottom: 1rem; }
 .ref-text { font-size: 1.25rem; margin: 1rem 0; }
+
+.quote-ok { color: #198754; }
+.quote-bad { color: #fff; background: #dc3545; border-radius: .25rem; padding: 0 .25rem; font-weight: 600; }
+.quote-mistake { border-color: #dc3545; }
+.quote-heard { color: #6c757d; font-style: italic; }
+
+.ref-asks { color: #6c757d; margin: 0 0 .75rem; padding-left: 1.25rem; }
+.ref-answers dt { font-weight: 600; margin-top: .5rem; }
+.ref-answers dd { margin-left: 0; }

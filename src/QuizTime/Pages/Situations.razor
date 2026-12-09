@@ -1,0 +1,45 @@
+@page "/situations"
+@inject PassageService Passages
+
+<PageTitle>Situation questions</PageTitle>
+
+<h1>Situation questions</h1>
+
+@if (cards is null)
+{
+    <p>
+        You're given the start of a quote from Ruth and the kinds of question to answer. Finish the
+        quote, then say who said it, to whom, where, when and so on.
+    </p>
+    @if (message is not null)
+    {
+        <div class="alert alert-warning">@message</div>
+    }
+    <ChapterPicker OnStart="StartAsync" />
+}
+else
+{
+    <FlashcardExercise Cards="cards" Passage="@passage"
+                       Instructions="Finish the quote and answer the questions, then press"
+                       OnChangePassage="() => cards = null" />
+}
+
+@code {
+    private List<Card>? cards;
+    private string passage = "";
+    private string? message;
+
+    private async Task StartAsync(ISet<ChapterKey> chapters)
+    {
+        var found = await Passages.GetSituationCardsAsync(chapters);
+        if (found.Count == 0)
+        {
+            message = "There are no situation questions in the chapters you chose. Only the book of Ruth has quotes.";
+            return;
+        }
+
+        message = null;
+        passage = Describe.Chapters(chapters);
+        cards = found;
+    }
+}

@@ -1,0 +1,485 @@
+[
+    {
+        "quote":  "Go, return each to her mother's house: the LORD deal kindly with you, as ye have dealt with the dead, and with me.",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  8,
+        "who":  "Naomi",
+        "to":  "Her two daughters-in-law, Orpah and Ruth",
+        "reply":  "Surely we will return with thee unto thy people.",
+        "where":  "On the road leaving Moab to return to the land of Judah"
+    },
+    {
+        "quote":  "Surely we will return with thee unto thy people.",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  10,
+        "who":  "Orpah and Ruth",
+        "to":  "Naomi",
+        "inReplyTo":  "Go, return each to her mother's house: the LORD deal kindly with you, as ye have dealt with the dead, and with me.",
+        "reply":  "Turn again, my daughters: why will ye go with me? are there yet any more sons in my womb, that they may be your husbands?"
+    },
+    {
+        "quote":  "Turn again, my daughters: why will ye go with me? are there yet any more sons in my womb, that they may be your husbands?",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  11,
+        "who":  "Naomi",
+        "to":  "Orpah and Ruth",
+        "inReplyTo":  "Surely we will return with thee unto thy people."
+    },
+    {
+        "quote":  "Behold, thy sister in law is gone back unto her people, and unto her gods: return thou after thy sister in law.",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  15,
+        "who":  "Naomi",
+        "to":  "Ruth",
+        "reply":  "Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God"
+    },
+    {
+        "quote":  "Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  16,
+        "who":  "Ruth",
+        "to":  "Naomi",
+        "inReplyTo":  "Behold, thy sister in law is gone back unto her people, and unto her gods: return thou after thy sister in law."
+    },
+    {
+        "quote":  "Is this Naomi?",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  19,
+        "who":  "The people of Bethlehem (all the city)",
+        "to":  "One another, about Naomi",
+        "reply":  "Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.",
+        "where":  "Bethlehem",
+        "when":  "At the beginning of barley harvest, when Naomi and Ruth arrived"
+    },
+    {
+        "quote":  "Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.",
+        "book":  "Ruth",
+        "chapter":  1,
+        "verse":  20,
+        "who":  "Naomi",
+        "to":  "The people of Bethlehem",
+        "inReplyTo":  "Is this Naomi?",
+        "where":  "Bethlehem",
+        "when":  "When she and Ruth arrived in Bethlehem"
+    },
+    {
+        "quote":  "Let me now go to the field, and glean ears of corn after him in whose sight I shall find grace.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  2,
+        "who":  "Ruth",
+        "to":  "Naomi",
+        "reply":  "Go, my daughter.",
+        "when":  "During the barley harvest"
+    },
+    {
+        "quote":  "Go, my daughter.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  2,
+        "who":  "Naomi",
+        "to":  "Ruth",
+        "inReplyTo":  "Let me now go to the field, and glean ears of corn after him in whose sight I shall find grace."
+    },
+    {
+        "quote":  "The LORD be with you.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  4,
+        "who":  "Boaz",
+        "to":  "The reapers",
+        "reply":  "The LORD bless thee.",
+        "where":  "Boaz's field"
+    },
+    {
+        "quote":  "The LORD bless thee.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  4,
+        "who":  "The reapers",
+        "to":  "Boaz",
+        "inReplyTo":  "The LORD be with you.",
+        "where":  "Boaz's field"
+    },
+    {
+        "quote":  "Whose damsel is this?",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  5,
+        "who":  "Boaz",
+        "to":  "His servant who was set over the reapers",
+        "reply":  "It is the Moabitish damsel that came back with Naomi out of the country of Moab"
+    },
+    {
+        "quote":  "It is the Moabitish damsel that came back with Naomi out of the country of Moab",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  6,
+        "who":  "The servant who was set over the reapers",
+        "to":  "Boaz",
+        "inReplyTo":  "Whose damsel is this?"
+    },
+    {
+        "quote":  "I pray you, let me glean and gather after the reapers among the sheaves",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  7,
+        "who":  "Ruth",
+        "to":  "The servant who was set over the reapers (he reported it to Boaz)",
+        "when":  "In the morning"
+    },
+    {
+        "quote":  "Hearest thou not, my daughter? Go not to glean in another field, neither go from hence, but abide here fast by my maidens",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  8,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "where":  "In the field where Ruth was gleaning"
+    },
+    {
+        "quote":  "Why have I found grace in thine eyes, that thou shouldest take knowledge of me, seeing I am a stranger?",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  10,
+        "who":  "Ruth",
+        "to":  "Boaz",
+        "inReplyTo":  "Hearest thou not, my daughter? Go not to glean in another field, neither go from hence, but abide here fast by my maidens",
+        "reply":  "It hath fully been shewed me, all that thou hast done unto thy mother in law since the death of thine husband: and how thou hast left thy father and thy mother, and the land of thy nativity, and art come unto a people which thou knewest not heretofore.",
+        "where":  "In the field where Ruth was gleaning"
+    },
+    {
+        "quote":  "It hath fully been shewed me, all that thou hast done unto thy mother in law since the death of thine husband: and how thou hast left thy father and thy mother, and the land of thy nativity, and art come unto a people which thou knewest not heretofore.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  11,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "inReplyTo":  "Why have I found grace in thine eyes, that thou shouldest take knowledge of me, seeing I am a stranger?",
+        "reply":  "Let me find favour in thy sight, my lord; for that thou hast comforted me, and for that thou hast spoken friendly unto thine handmaid, though I be not like unto one of thine handmaidens."
+    },
+    {
+        "quote":  "Let me find favour in thy sight, my lord; for that thou hast comforted me, and for that thou hast spoken friendly unto thine handmaid, though I be not like unto one of thine handmaidens.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  13,
+        "who":  "Ruth",
+        "to":  "Boaz",
+        "inReplyTo":  "The LORD recompense thy work, and a full reward be given thee of the LORD God of Israel, under whose wings thou art come to trust.",
+        "reply":  "At mealtime come thou hither, and eat of the bread, and dip thy morsel in the vinegar."
+    },
+    {
+        "quote":  "At mealtime come thou hither, and eat of the bread, and dip thy morsel in the vinegar.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  14,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "inReplyTo":  "Let me find favour in thy sight, my lord; for that thou hast comforted me, and for that thou hast spoken friendly unto thine handmaid, though I be not like unto one of thine handmaidens.",
+        "when":  "At mealtime"
+    },
+    {
+        "quote":  "Let her glean even among the sheaves, and reproach her not",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  15,
+        "who":  "Boaz",
+        "to":  "His young men",
+        "when":  "When Ruth rose up to glean after the meal"
+    },
+    {
+        "quote":  "Where hast thou gleaned to day? and where wroughtest thou? blessed be he that did take knowledge of thee.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  19,
+        "who":  "Naomi",
+        "to":  "Ruth",
+        "reply":  "The man's name with whom I wrought to day is Boaz.",
+        "where":  "In the city (Bethlehem)",
+        "when":  "In the evening, after Ruth returned from gleaning"
+    },
+    {
+        "quote":  "The man's name with whom I wrought to day is Boaz.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  19,
+        "who":  "Ruth",
+        "to":  "Naomi",
+        "inReplyTo":  "Where hast thou gleaned to day? and where wroughtest thou? blessed be he that did take knowledge of thee.",
+        "reply":  "Blessed be he of the LORD, who hath not left off his kindness to the living and to the dead.",
+        "where":  "In the city (Bethlehem)",
+        "when":  "In the evening, after Ruth returned from gleaning"
+    },
+    {
+        "quote":  "Blessed be he of the LORD, who hath not left off his kindness to the living and to the dead.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  20,
+        "who":  "Naomi",
+        "to":  "Ruth (her daughter-in-law)",
+        "inReplyTo":  "The man's name with whom I wrought to day is Boaz.",
+        "when":  "In the evening, after Ruth returned from gleaning"
+    },
+    {
+        "quote":  "The man is near of kin unto us, one of our next kinsmen.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  20,
+        "who":  "Naomi",
+        "to":  "Ruth (her daughter-in-law)",
+        "inReplyTo":  "The man's name with whom I wrought to day is Boaz.",
+        "reply":  "He said unto me also, Thou shalt keep fast by my young men, until they have ended all my harvest.",
+        "when":  "In the evening, after Ruth returned from gleaning"
+    },
+    {
+        "quote":  "He said unto me also, Thou shalt keep fast by my young men, until they have ended all my harvest.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  21,
+        "who":  "Ruth",
+        "to":  "Naomi",
+        "inReplyTo":  "The man is near of kin unto us, one of our next kinsmen.",
+        "reply":  "It is good, my daughter, that thou go out with his maidens, that they meet thee not in any other field."
+    },
+    {
+        "quote":  "Thou shalt keep fast by my young men, until they have ended all my harvest.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  21,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "when":  "While Ruth was gleaning (she told Naomi later)"
+    },
+    {
+        "quote":  "It is good, my daughter, that thou go out with his maidens, that they meet thee not in any other field.",
+        "book":  "Ruth",
+        "chapter":  2,
+        "verse":  22,
+        "who":  "Naomi",
+        "to":  "Ruth (her daughter-in-law)",
+        "inReplyTo":  "He said unto me also, Thou shalt keep fast by my young men, until they have ended all my harvest."
+    },
+    {
+        "quote":  "My daughter, shall I not seek rest for thee, that it may be well with thee?",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  1,
+        "who":  "Naomi",
+        "to":  "Ruth (her daughter-in-law)",
+        "when":  "After the barley and wheat harvest had ended"
+    },
+    {
+        "quote":  "All that thou sayest unto me I will do.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  5,
+        "who":  "Ruth",
+        "to":  "Naomi",
+        "inReplyTo":  "And it shall be, when he lieth down, that thou shalt mark the place where he shall lie, and thou shalt go in, and uncover his feet, and lay thee down; and he will tell thee what thou shalt do."
+    },
+    {
+        "quote":  "Who art thou?",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  9,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "reply":  "I am Ruth thine handmaid: spread therefore thy skirt over thine handmaid; for thou art a near kinsman.",
+        "when":  "At midnight"
+    },
+    {
+        "quote":  "I am Ruth thine handmaid: spread therefore thy skirt over thine handmaid; for thou art a near kinsman.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  9,
+        "who":  "Ruth",
+        "to":  "Boaz",
+        "inReplyTo":  "Who art thou?",
+        "reply":  "Blessed be thou of the LORD, my daughter: for thou hast shewed more kindness in the latter end than at the beginning, inasmuch as thou followedst not young men, whether poor or rich.",
+        "when":  "At midnight"
+    },
+    {
+        "quote":  "Blessed be thou of the LORD, my daughter: for thou hast shewed more kindness in the latter end than at the beginning, inasmuch as thou followedst not young men, whether poor or rich.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  10,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "inReplyTo":  "I am Ruth thine handmaid: spread therefore thy skirt over thine handmaid; for thou art a near kinsman.",
+        "when":  "At midnight"
+    },
+    {
+        "quote":  "Let it not be known that a woman came into the floor.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  14,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "where":  "The threshingfloor",
+        "when":  "In the early morning, before one could know another"
+    },
+    {
+        "quote":  "Bring the vail that thou hast upon thee, and hold it.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  15,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "where":  "The threshingfloor",
+        "when":  "In the early morning, before Ruth went back to the city"
+    },
+    {
+        "quote":  "Who art thou, my daughter?",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  16,
+        "who":  "Naomi",
+        "to":  "Ruth",
+        "reply":  "These six measures of barley gave he me; for he said to me, Go not empty unto thy mother in law.",
+        "when":  "When Ruth came back to her mother-in-law"
+    },
+    {
+        "quote":  "These six measures of barley gave he me; for he said to me, Go not empty unto thy mother in law.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  17,
+        "who":  "Ruth",
+        "to":  "Naomi",
+        "inReplyTo":  "Who art thou, my daughter?",
+        "reply":  "Sit still, my daughter, until thou know how the matter will fall: for the man will not be in rest, until he have finished the thing this day.",
+        "when":  "When Ruth came back from the threshingfloor"
+    },
+    {
+        "quote":  "Go not empty unto thy mother in law.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  17,
+        "who":  "Boaz",
+        "to":  "Ruth",
+        "when":  "In the early morning"
+    },
+    {
+        "quote":  "Sit still, my daughter, until thou know how the matter will fall: for the man will not be in rest, until he have finished the thing this day.",
+        "book":  "Ruth",
+        "chapter":  3,
+        "verse":  18,
+        "who":  "Naomi",
+        "to":  "Ruth",
+        "inReplyTo":  "These six measures of barley gave he me; for he said to me, Go not empty unto thy mother in law."
+    },
+    {
+        "quote":  "Ho, such a one! turn aside, sit down here.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  1,
+        "who":  "Boaz",
+        "to":  "The nearer kinsman (the kinsman of whom Boaz had spoken)",
+        "where":  "The gate of the city"
+    },
+    {
+        "quote":  "Sit ye down here.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  2,
+        "who":  "Boaz",
+        "to":  "Ten of the elders of the city",
+        "where":  "The gate of the city"
+    },
+    {
+        "quote":  "Naomi, that is come again out of the country of Moab, selleth a parcel of land, which was our brother Elimelech's",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  3,
+        "who":  "Boaz",
+        "to":  "The nearer kinsman"
+    },
+    {
+        "quote":  "Buy it before the inhabitants, and before the elders of my people. If thou wilt redeem it, redeem it: but if thou wilt not redeem it, then tell me, that I may know: for there is none to redeem it beside thee; and I am after thee.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  4,
+        "who":  "Boaz",
+        "to":  "The nearer kinsman",
+        "reply":  "I will redeem it."
+    },
+    {
+        "quote":  "I will redeem it.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  4,
+        "who":  "The nearer kinsman",
+        "to":  "Boaz",
+        "inReplyTo":  "Buy it before the inhabitants, and before the elders of my people. If thou wilt redeem it, redeem it: but if thou wilt not redeem it, then tell me, that I may know: for there is none to redeem it beside thee; and I am after thee.",
+        "reply":  "What day thou buyest the field of the hand of Naomi, thou must buy it also of Ruth the Moabitess, the wife of the dead, to raise up the name of the dead upon his inheritance."
+    },
+    {
+        "quote":  "What day thou buyest the field of the hand of Naomi, thou must buy it also of Ruth the Moabitess, the wife of the dead, to raise up the name of the dead upon his inheritance.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  5,
+        "who":  "Boaz",
+        "to":  "The nearer kinsman",
+        "inReplyTo":  "I will redeem it.",
+        "reply":  "I cannot redeem it for myself, lest I mar mine own inheritance: redeem thou my right to thyself; for I cannot redeem it."
+    },
+    {
+        "quote":  "I cannot redeem it for myself, lest I mar mine own inheritance: redeem thou my right to thyself; for I cannot redeem it.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  6,
+        "who":  "The nearer kinsman",
+        "to":  "Boaz",
+        "inReplyTo":  "What day thou buyest the field of the hand of Naomi, thou must buy it also of Ruth the Moabitess, the wife of the dead, to raise up the name of the dead upon his inheritance."
+    },
+    {
+        "quote":  "Buy it for thee.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  8,
+        "who":  "The nearer kinsman",
+        "to":  "Boaz"
+    },
+    {
+        "quote":  "Ye are witnesses this day, that I have bought all that was Elimelech's, and all that was Chilion's and Mahlon's, of the hand of Naomi.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  9,
+        "who":  "Boaz",
+        "to":  "The elders and all the people",
+        "reply":  "We are witnesses.",
+        "when":  "That day"
+    },
+    {
+        "quote":  "We are witnesses.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  11,
+        "who":  "All the people at the gate, and the elders",
+        "to":  "Boaz",
+        "inReplyTo":  "Ye are witnesses this day, that I have bought all that was Elimelech's, and all that was Chilion's and Mahlon's, of the hand of Naomi.",
+        "where":  "The gate of the city"
+    },
+    {
+        "quote":  "Blessed be the LORD, which hath not left thee this day without a kinsman, that his name may be famous in Israel.",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  14,
+        "who":  "The women of Bethlehem",
+        "to":  "Naomi",
+        "when":  "After the baby was born"
+    },
+    {
+        "quote":  "There is a son born to Naomi",
+        "book":  "Ruth",
+        "chapter":  4,
+        "verse":  17,
+        "who":  "The women, her neighbours",
+        "when":  "After the baby was born"
+    }
+]

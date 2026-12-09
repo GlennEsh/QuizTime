@@ -1,0 +1,28 @@
+@page "/clue-words"
+@inject PassageService Passages
+
+<PageTitle>Clue words</PageTitle>
+
+<h1>Clue words</h1>
+
+@if (cards is null)
+{
+    <ChapterPicker OnStart="StartAsync" />
+}
+else
+{
+    <FlashcardExercise Cards="cards" Passage="@passage"
+                       Instructions="Recall the verse that has this word, then press"
+                       OnChangePassage="() => cards = null" />
+}
+
+@code {
+    private List<Card>? cards;
+    private string passage = "";
+
+    private async Task StartAsync(ISet<ChapterKey> chapters)
+    {
+        cards = await Passages.GetClueWordCardsAsync(chapters);
+        passage = Describe.Chapters(chapters);
+    }
+}

@@ -37,8 +37,9 @@ else
 }
 
 @code {
-    /// <summary>Local-storage key under which this exercise remembers its chapter selection.</summary>
-    [Parameter, EditorRequired] public string SettingsKey { get; set; } = "";
+
+    /// <summary>One selection shared by every exercise, remembered in local storage.</summary>
+    private const string SettingsKey = "chapters";
 
     [Parameter] public EventCallback<ISet<ChapterKey>> OnStart { get; set; }
 
